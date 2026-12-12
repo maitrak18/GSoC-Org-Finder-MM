@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gsoc-finder-20260509130802';
+const CACHE_NAME = 'gsoc-finder-20261212090842';
 
 // Basic caching for offline resilience
 self.addEventListener('install', (event) => {
